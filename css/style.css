@@ -1,0 +1,101 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background:#020a16fb;
+  color: aliceblue;
+}
+
+header {
+  background: #36568dfb;
+  color: #020a16fb;
+  padding: 20px;
+  text-align: center;
+  height: ;
+}
+
+.section {
+  padding: 60px 0;
+}
+
+.hero {
+  height: 20vh;
+  background: url("images/hero.jpg") center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: rgb(0, 0, 0);
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #36568dfb;
+  color: aliceblue;
+}
+
+.hero div {
+  position: relative;
+  z-index: 1;
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(-20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideInLeft {
+  0% { opacity: 0; transform: translateX(-50px); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes slideInRight {
+  0% { opacity: 0; transform: translateX(50px); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+
+.fadeIn {
+  animation: fadeIn 1.5s ease-out forwards;
+}
+
+.slideInLeft {
+  animation: slideInLeft 1.5s ease-out forwards;
+}
+
+.slideInRight {
+  animation: slideInRight 1.5s ease-out forwards;
+}
+
+.btn-animate {
+  transition: 0.3s;
+}
+
+.btn-animate:hover {
+  transform: scale(1.1);
+  background-color: #ff3c00;
+  color: #000000;
+}
+
+.section img {
+  width: 60%;
+  border-radius: 100px;
+  align-items: center;
+}
+ul{color: #ff3c00;
+padding: 0%;
+margin: 0%;
+text-align: center;}
+
+li{display: inline-block;
+margin-right: 10px;}
+
+li a{color: aliceblue;
+text-decoration: none;
+}
+
+li a:hover{color: #ff3c00;}
